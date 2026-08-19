@@ -39,3 +39,6 @@ outputs/
 
 # Local model artifacts
 models/*.pkl
+!models/best_model.pkl
+!models/scaler.pkl
+!models/categorical_encoders.pkl
