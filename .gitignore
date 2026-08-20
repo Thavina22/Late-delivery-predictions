@@ -36,6 +36,10 @@ data/*.xlsx
 
 # Generated outputs
 outputs/
+!outputs/
+outputs/*
+!outputs/reports/
+!outputs/reports/*.csv
 
 # Local model artifacts
 models/*.pkl
